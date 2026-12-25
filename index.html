@@ -320,7 +320,8 @@ figure { margin: 0; }
 @media (max-aspect-ratio: 1/1) {
   .scene { width: max(100cqw, min(165cqw, 92cqh), 80cqh); top: auto; bottom: max(11.125rem, 24cqh); left: 51%; }
   .scene__bg { -webkit-mask-image: linear-gradient(transparent, var(--mask-solid) 34%, var(--mask-solid) 80%, transparent); mask-image: linear-gradient(transparent, var(--mask-solid) 34%, var(--mask-solid) 80%, transparent); }
-  .hero h1 { left: 49%; font-size: min(22vw, 11.6vh, 30vh - 8.375rem); }
+  .hero { min-height: max(100svh, 37.5rem); }
+  .hero h1 { left: 49%; font-size: min(22vw, 11.6cqh, 30cqh - 8.375rem); }
   .hero h1 span { display: block; }
 }
 @media (prefers-reduced-motion: reduce) {
