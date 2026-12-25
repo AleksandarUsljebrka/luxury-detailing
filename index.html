@@ -75,7 +75,7 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-curtain: cubic-bezier(0.77, 0, 0.18, 1);
   --steel-1: oklch(80% 0.004 250); --steel-2: oklch(58% 0.008 250); --steel-3: oklch(32% 0.008 250); --steel-shine: oklch(99% 0.005 250); --steel-glow: oklch(99% 0.005 250 / 0.35); --steel-0: oklch(99% 0.005 250 / 0);
-  --hero-grey: oklch(72% 0.004 250); --glare: oklch(99% 0.005 250 / 0.16); --glare-btn: oklch(55% 0.006 250 / 0.3);
+  --hero-white: oklch(100% 0.001 250); --glare: oklch(99% 0.005 250 / 0.16); --glare-btn: oklch(55% 0.006 250 / 0.3);
   --t0: 0.85s; /* trenutak kad se reč skupi u liniju i kreće zavesa */
   --dur-press: 160ms; --dur-short: 220ms; --dur-reveal: 800ms; --dur-open: 1200ms;
 }
@@ -126,7 +126,7 @@ figure { margin: 0; }
 
 /* ---------- hero: otvaranje zavese ---------- */
 .hero { position: relative; overflow: hidden; min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 7.5rem; background: var(--color-bg); color: var(--color-text); isolation: isolate; }
-/* scena u slojevima: garaža, sivi naslov, pa auto ispred njega. Svi slojevi dele isti okvir 1344x756 */
+/* scena u slojevima: garaža, beli naslov, pa auto ispred njega. Svi slojevi dele isti okvir 1344x756 */
 .hero__img { position: absolute; inset: 0; z-index: -2; container-type: size; overflow: hidden; }
 .scene { --hero-w: 100cqw; position: absolute; width: max(100cqw, 177.78cqh); aspect-ratio: 1344 / 756; left: 50%; top: max(0px, 5.5rem - max(8.4cqw, 14.9cqh)); container-type: inline-size; translate: -50% 0; animation: focus 0.9s calc(var(--t0) + 0.1s) var(--ease-out) both; }
 .scene img { display: block; width: 100%; height: 100%; max-width: none; }
@@ -134,7 +134,7 @@ figure { margin: 0; }
 .scene__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(var(--scrim-top), var(--scrim-0) 20%); }
 .scene img.scene__car { position: absolute; inset: 0 0 auto; height: 63.492%; }
 /* naslov stoji na visini krova, auto mu zaklanja samo donju ivicu. Slova su tačno od leve do desne ivice containera: obris teksta je širok 11.46em */
-.hero h1 { position: absolute; left: calc(50% + 0.03em); bottom: calc(72.75% - 0.066em); translate: -50% 0; font-size: calc(min(var(--hero-w) - 2 * var(--gutter), var(--container)) / 11.46); line-height: 0.8; letter-spacing: 0; word-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; text-align: center; color: var(--hero-grey); }
+.hero h1 { position: absolute; left: calc(50% + 0.03em); bottom: calc(72.75% - 0.066em); translate: -50% 0; font-size: calc(min(var(--hero-w) - 2 * var(--gutter), var(--container)) / 11.46); line-height: 0.8; letter-spacing: 0; word-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; text-align: center; color: var(--hero-white); }
 .hero__shade { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(to top, var(--scrim) 0%, var(--scrim-0) 42%); }
 .curtain { position: absolute; top: 0; bottom: 0; width: 50.5%; background: var(--color-bg); z-index: 1; pointer-events: none; animation: curtain 0.8s calc(var(--t0) + 0.15s) var(--ease-curtain) both; }
 .curtain--l { left: 0; transform: translateX(-101%); }
